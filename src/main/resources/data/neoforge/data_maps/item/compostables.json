@@ -1,0 +1,10 @@
+{
+  "values": {
+    "bountiful:bounty": {
+      "chance": 0.5
+    },
+    "bountiful:decree": {
+      "chance": 0.85
+    }
+  }
+}

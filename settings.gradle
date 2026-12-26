@@ -1,0 +1,10 @@
+pluginManagement {
+    repositories {
+        // 使用 NeoForge ModDevGradle 插件与 Kotlin 插件所需的官方仓库。
+        gradlePluginPortal()
+        mavenCentral()
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+rootProject.name = 'bountiful'
