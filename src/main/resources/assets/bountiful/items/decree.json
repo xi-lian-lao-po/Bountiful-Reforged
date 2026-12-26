@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "bountiful:decree_known",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "bountiful:item/decree-known"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "bountiful:item/decree-unknown"
+    }
+  }
+}

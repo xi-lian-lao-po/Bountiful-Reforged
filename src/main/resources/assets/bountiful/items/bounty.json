@@ -1,0 +1,40 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "bountiful:bounty_rarity",
+    "cases": [
+      {
+        "when": "uncommon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bountiful:item/bounty-uncommon"
+        }
+      },
+      {
+        "when": "rare",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bountiful:item/bounty-rare"
+        }
+      },
+      {
+        "when": "epic",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bountiful:item/bounty-epic"
+        }
+      },
+      {
+        "when": "legendary",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bountiful:item/bounty-epic"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "bountiful:item/bounty-common"
+    }
+  }
+}
